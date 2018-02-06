@@ -3,7 +3,7 @@
 * [서비스 개발 유의사항](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
 * [서비스 개발 프로세스](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
     * [회원 가입](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
-    * [서비스 신청]()
+    * [서비스 신청](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EC%B2%AD)
     * [서비스 개발]()
     * [서비스 검증]()
     * [상용 출시]()
