@@ -8,7 +8,7 @@
     * [서비스 검증](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B2%80%EC%A6%9D)
     * [상용 출시](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%83%81%EC%9A%A9-%EC%B6%9C%EC%8B%9C)
 * [개발자 Console](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-Console)
-    * [서비스 정보]()
+    * [서비스 정보](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A0%95%EB%B3%B4)
     * [서비스 SDK 정보]()
     * [개발자 모드]()
     * [멤버]()
