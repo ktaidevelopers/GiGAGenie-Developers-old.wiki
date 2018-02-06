@@ -5,7 +5,7 @@
     * [회원 가입](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
     * [서비스 신청](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EC%B2%AD)
     * [서비스 개발](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C)
-    * [서비스 검증]()
+    * [서비스 검증](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B2%80%EC%A6%9D)
     * [상용 출시]()
 * [개발자 Console]()
     * [서비스 정보]()
