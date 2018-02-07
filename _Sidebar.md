@@ -1,6 +1,6 @@
 ## User Guide
 * [개요](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B8%B0%EA%B0%80%EC%A7%80%EB%8B%88-%EA%B0%9C%EB%B0%9C%EC%9E%90-%ED%8F%AC%ED%84%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
-* [SDK & AI Kits 소개](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits)
+* [SDK & AI Kits 소개](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-%EC%86%8C%EA%B0%9C)
     * [서비스 SDK](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-SDK)
     * [Dialog Kit](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/Dialog-Kit)
     * [Voice Kit](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/Voice-Kit)
