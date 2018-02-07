@@ -2,6 +2,7 @@
 * [개요](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B8%B0%EA%B0%80%EC%A7%80%EB%8B%88-%EA%B0%9C%EB%B0%9C%EC%9E%90-%ED%8F%AC%ED%84%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [SDK & AI Kits 소개](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-%EC%86%8C%EA%B0%9C)
 * [Tutorial](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/Tutorial)
+    * [서비스 초기 설정](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
     * [신문 보기 서비스](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%8B%A0%EB%AC%B8-%EB%B3%B4%EA%B8%B0-%EC%84%9C%EB%B9%84%EC%8A%A4)
     * [피자 주문 서비스](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%ED%94%BC%EC%9E%90-%EC%A3%BC%EB%AC%B8-%EC%84%9C%EB%B9%84%EC%8A%A4)
 * [서비스 개발 유의사항](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
