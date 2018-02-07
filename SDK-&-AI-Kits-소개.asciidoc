@@ -1,1 +1,8 @@
-.
+
+
+
+
+
+* [서비스 SDK 바로가기](https://gigagenie.ai/resources/serviceSdk)
+* [Dialog Kit 바로가기](https://gigagenie.ai/resources/dialogKit)
+* [Voice Kit 바로가기](https://gigagenie.ai/resources/voiceKit)
