@@ -1,1 +1,1 @@
-Copyright ⓒ 2017-2018 KT Corp. All Rights Reserved
+Copyright ⓒ KT Corp. All Rights Reserved
