@@ -5,7 +5,7 @@
 
 ### * 서비스 SDK 정보 등록 창
 
-<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo2.PNG" width="90%"></img>
+<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo2.PNG"></img>
 
 ### ㅇ 발화어 정보
 * **Invoke Name** - 3rd Party사의 발화문임을 기가지니가 인지할 수 있는 호출어입니다.  
