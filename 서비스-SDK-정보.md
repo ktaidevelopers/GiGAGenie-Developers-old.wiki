@@ -1,5 +1,5 @@
 ## Service SDK 정보 등록/수정 
-개발중인 서비스의 Invoke, Intent 등 기가지니와 연동할 정보들을 입력합니다.  
+개발중인 서비스의 Invoke, Intent 등 기가지니와 연동할 정보 입력  
 
 [[https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo1.PNG]]
 
