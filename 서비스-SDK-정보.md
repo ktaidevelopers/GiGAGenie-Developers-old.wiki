@@ -1,11 +1,11 @@
 ## Service SDK 정보 등록/수정 
 개발중인 서비스의 Invoke, Intent 등 기가지니와 연동할 정보를 입력할 수 있습니다.  
 
-<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo1.PNG" width="30%"></img>
+<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo1.PNG" width="40%"></img>
 
 ### * 서비스 SDK 정보 등록 창
 
-<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo2.PNG" width="80%"></img>
+<img src="https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/svcsdkinfo2.PNG" width="90%"></img>
 
 ### ㅇ 발화어 정보
 * **Invoke Name** - 3rd Party사의 발화문임을 기가지니가 인지할 수 있는 호출어입니다.  
