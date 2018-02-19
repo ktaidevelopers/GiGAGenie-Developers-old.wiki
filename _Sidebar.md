@@ -19,7 +19,8 @@
 * [자주 묻는 질문](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8)
 * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
 * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
-    * [서비스 SDK 바로가기](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki)
+    * [서비스 SDK 바로가기](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki)  
+      * [샘플 코드](https://github.com/GiGAGenie-ServiceSDK)
     * [Dialog Kit 바로가기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki)
     * [Voice Kit 바로가기](https://github.com/GiGAGenie-VoiceKit/UserGuide/wiki)
 
