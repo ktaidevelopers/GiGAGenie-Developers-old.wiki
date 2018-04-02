@@ -1,4 +1,4 @@
-# Document History
+# GiGA Genie Developers User Guide
 
 ## 0.1 Initial Version (2018/02/19)
 
