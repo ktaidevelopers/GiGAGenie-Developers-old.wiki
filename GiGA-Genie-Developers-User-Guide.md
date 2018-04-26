@@ -10,4 +10,5 @@
     * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
     * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
 
+![](https://youtu.be/6aVfbI7oC-w)
 
