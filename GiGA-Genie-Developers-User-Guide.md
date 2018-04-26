@@ -12,4 +12,4 @@
 
 ## [영상]기가지니 AI Kits 개발 가이드 Part.1 (아래의 이미지 클릭)
 
-[![](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/6aVfbI7oC-w)
+[![](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/guide1.png?raw=true](https://youtu.be/6aVfbI7oC-w)
