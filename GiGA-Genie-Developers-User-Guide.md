@@ -10,6 +10,6 @@
     * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
     * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
 
-* [영상]기가지니 AI Kits 개발 가이드 Part.1 (아래의 이미지 클릭)
+# [영상]기가지니 AI Kits 개발 가이드 Part.1 (아래의 이미지 클릭)
 
 [![](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/6aVfbI7oC-w)
