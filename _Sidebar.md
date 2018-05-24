@@ -24,4 +24,5 @@
     * [서비스 SDK 바로가기](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki)  
       - [샘플 코드](https://github.com/GiGAGenie-ServiceSDK)
     * [Dialog Kit 바로가기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki)
+      - [Dialog Kit 자주 묻는 질문 바로가기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/7.-FAQ-(%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8))
     * [Voice Kit 바로가기](https://github.com/GiGAGenie-VoiceKit/UserGuide/wiki)
