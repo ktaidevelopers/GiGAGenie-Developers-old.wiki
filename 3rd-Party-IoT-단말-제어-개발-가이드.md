@@ -1,3 +1,6 @@
+  
+  
+### [GiGA Genie + IoT 단말 제어 개발 가이드 바로가기]()
 
 해당 시나리오는 IoT Makers 및 홈 IoT API와 별개로,  
 기가지니 웹 앱 서비스를 기반으로 3rd Party의 IoT 단말을 제어하는 개발 시나리오 입니다.
