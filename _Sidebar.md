@@ -9,7 +9,7 @@
     * [서비스 상용](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%9A%A9)
     * [서비스 업데이트](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
     * [AI MAKERS KIT 서비스 신청](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/AI-MAKERS-KIT-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EC%B2%AD)
-    * [GiGA Genie + IoT 단말 제어 개발 가이드]()
+    * [GiGA Genie + IoT 단말 제어 개발 가이드](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/3rd-Party-IoT-%EB%8B%A8%EB%A7%90-%EC%A0%9C%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [3rd Party TV GUI Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/GigaGenie_TV_StyleGuide_0508.pdf)
 * [개발자 Console](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-Console)
     * [서비스 정보](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A0%95%EB%B3%B4)
