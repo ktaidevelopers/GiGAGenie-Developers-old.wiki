@@ -1,6 +1,7 @@
 * 본 문서는 기가지니 개발자 포털을 통해 서비스를 개발 하는 개발자를 위한 가이드를 제공함  
    
     * [개요](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/GiGA-Genie-Developers-User-Guide)
+    * [개발자 교육 발표 자료](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/AI%20Kits%20%EA%B0%9C%EB%B0%9C%EC%9E%90%20%EA%B5%90%EC%9C%A1_180625.pdf)
     * [SDK & AI Kits 소개](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-%EC%86%8C%EA%B0%9C)
     * [**Tutorial**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/Tutorial)
     * [**서비스 개발 유의사항**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
@@ -9,7 +10,7 @@
     * [개발자 Console](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-Console)
     * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
     * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
-    * [개발자 교육 발표 자료](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/AI%20Kits%20%EA%B0%9C%EB%B0%9C%EC%9E%90%20%EA%B5%90%EC%9C%A1_180625.pdf)
+
 
 ## [영상]기가지니 AI Kits 개발 가이드 Part.1 (아래의 이미지 클릭)
 [![](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/guide1.png?raw=true)](https://youtu.be/6aVfbI7oC-w)
