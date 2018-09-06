@@ -4,7 +4,8 @@
 
 해당 시나리오는 **IoT Makers 및 홈 IoT API와 별개**로,  
 기가지니 웹 앱 서비스를 기반으로 3rd Party의 IoT 단말을 제어하는 개발 시나리오 입니다.  
-[기가지니 웹 앱 서비스 튜토리얼 바로가기]()
+
+[기가지니 웹 앱 서비스 소개 자료](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/AI%20Kits%20%EA%B0%9C%EB%B0%9C%EC%9E%90%20%EA%B5%90%EC%9C%A1_180625.pdf)
 
 방식 : 기가지니 웹 앱 서비스 + 화면 UI 없이 명령만 전달  
 최초 연동 시, QR 코드로 앱 연동을 하게 하는 경우는 해당 인텐트만 Full Window with Sound로 진행
