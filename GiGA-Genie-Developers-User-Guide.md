@@ -9,7 +9,7 @@
     * [개발자 Console](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-Console)
     * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
     * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
-    * [개발자 교육 Session 1 자료](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/AI%20Kits%20%EA%B0%9C%EB%B0%9C%EC%9E%90%20%EA%B5%90%EC%9C%A1_180625.pdf)
+    * [개발자 교육 발표 자료](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/AI%20Kits%20%EA%B0%9C%EB%B0%9C%EC%9E%90%20%EA%B5%90%EC%9C%A1_180625.pdf)
 
 ## [영상]기가지니 AI Kits 개발 가이드 Part.1 (아래의 이미지 클릭)
 [![](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/guide1.png?raw=true)](https://youtu.be/6aVfbI7oC-w)
