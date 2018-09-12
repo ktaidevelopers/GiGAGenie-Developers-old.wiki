@@ -6,6 +6,7 @@
     * [**서비스 개발 유의사항**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
     * [**자주 묻는 질문**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8)
     * [서비스 개발 프로세스](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
+    * [](https://github.com/ktaidevelopers/GiGAGenie-Developers/blob/master/images/GigaGenie_TV_StyleGuide_0508.pdf)
     * [개발자 Console](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-Console)
     * [운영 정책](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9A%B4%EC%98%81-%EC%A0%95%EC%B1%85)
     * [SDK & AI Kits Guide](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-Guide)
