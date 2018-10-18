@@ -2,7 +2,7 @@
    
     * [개요](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/GiGA-Genie-Developers-User-Guide)
     * [SDK & AI Kits 소개](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/SDK-&-AI-Kits-%EC%86%8C%EA%B0%9C)
-    * [**Tutorial**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/Tutorial)
+    * **Tutorial** (업데이트 중)
     * [**서비스 개발 유의사항**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD)
     * [**자주 묻는 질문**](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8)
     * [서비스 개발 프로세스](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
