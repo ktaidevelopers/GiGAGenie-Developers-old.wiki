@@ -1,3 +1,9 @@
+
+## 개발 가이드가 변경되었습니다. 본 사이트가 로드 된다면, 아래 링크를 눌러주세요.  
+### [기가지니 개발 가이드 2.0 바로가기](https://ktaidevelopers.github.io)
+
+***
+
 * 본 문서는 기가지니 개발자 포털을 통해 서비스를 개발 하는 개발자를 위한 가이드를 제공함  
    
     * [개요](https://github.com/ktaidevelopers/GiGAGenie-Developers/wiki/GiGA-Genie-Developers-User-Guide)
